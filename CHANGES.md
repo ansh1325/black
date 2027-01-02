@@ -117,6 +117,8 @@
   parentheses that is the only argument of a call and has a trailing comma (#5996)
 - Fix crash when an operand and the operator after it both have a `# type: ignore`
   comment and another comment follows on its own line (#6115)
+- Fix crash when multiple comparison operands have redundant parentheses split over
+  lines (#6053)
 
 ### Configuration
 
